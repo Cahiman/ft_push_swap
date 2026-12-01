@@ -1,27 +1,30 @@
 NAME = libftprintf.a
+
 CC = cc
-CFLAGS = -Wall -Werror -Wextra
-AR = ar rcs
-RM = rm -f
+CFLAGS = -Wall -Wextra -Werror
+AR = ar
+ARFLAGS = rcs
 
-SRCS = ft_printf.c utils.c
-
+SRCS = ft_printf.c ft_printf_utils.c
 OBJS = $(SRCS:.c=.o)
+HEADERS = ft_printf.h ft_printf_utils.h
+
+.PHONY: all clean fclean re
 
 all: $(NAME)
 
 $(NAME): $(OBJS)
-		$(AR) $(NAME) $(OBJS)
+	rm -f $(NAME)
+	$(AR) $(ARFLAGS) $(NAME) $(OBJS)
 
-%.o: %.c ft_printf.h
-		$(CC) $(CFLAGS) -c $< -o $@
+%.o: %.c $(HEADERS)
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-		$(RM) $(OBJS)
+	rm -f $(OBJS)
 
 fclean: clean
-		$(RM) $(NAME)
+	rm -f $(NAME)
 
-re: fclean all
-
-.PHONY: all clean fclean re
+re: fclean
+	$(MAKE) all
