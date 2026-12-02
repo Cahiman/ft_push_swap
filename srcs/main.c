@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:51:00 by basianno          #+#    #+#             */
-/*   Updated: 2026/11/26 11:49:49 by basianno         ###   ########.fr       */
+/*   Updated: 2026/12/02 15:13:04 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,13 +24,14 @@ int	main()
 	data.b.data = malloc(sizeof(int) * 6);
 	if (!data.b.data)
 		return (free(data.a.data), 1);
-	data.a.data[0] = 2;
-	data.a.data[1] = 1;
-	data.a.data[2] = 3;
-	data.a.data[3] = 6;
-	data.a.data[4] = 5;
-	data.a.data[5] = 8;
+	data.a.data[0] = 6;
+	data.a.data[1] = 5;
+	data.a.data[2] = 4;
+	data.a.data[3] = 3;
+	data.a.data[4] = 2;
+	data.a.data[5] = 1;
 	data.a.size = 6;
+	double disorder = disorder_check(&data.a);
 	print_stacks(&data);
 	sa(&data);
 	print_stacks(&data);
@@ -48,9 +49,10 @@ int	main()
 	pa(&data);
 	pa(&data);
 	print_stacks(&data);
+	ft_printf("disorder -> %d\n", (int)(disorder * 10000));
 	while (i < OP_COUNT)
 	{
-		ft_printf("Operations : %d ", data.operation[i]);
+		ft_printf("Operations : %d\n", data.operation[i]);
 		i++;
 	}
 	free_all(&data);

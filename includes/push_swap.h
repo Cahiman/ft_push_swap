@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/11/27 18:35:26 by basianno         ###   ########.fr       */
+/*   Updated: 2026/12/02 15:06:17 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,4 +88,5 @@ void	error_exit(t_data *data, char **tab);
 
 void	print_stacks(t_data *data); // A ENLEVER PLUS TARD
 
+double	disorder_check(const t_stack *stack);
 #endif
