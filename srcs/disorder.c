@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 13:41:07 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/02 15:00:57 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/02 15:58:34 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,4 +37,23 @@ double	disorder_check(const t_stack *stack)
 		i++;
 	}
 	return ((double)inversions / pairs);
+}
+
+void	write_bench_disorder(double disorder)
+{
+	int	integer;
+	int	decimal;
+	int	int_disorder;
+
+	ft_putstr_fd("[bench] disorder: ", 2);
+	disorder *= 10000;
+	disorder += 0.5;
+	int_disorder = (int)disorder;
+	integer = int_disorder / 100;
+	decimal = int_disorder % 100;
+	ft_putnbr_fd(integer, 2);
+	ft_putchar_fd('.', 2);
+	ft_putnbr_fd(decimal / 10, 2);
+	ft_putnbr_fd(decimal % 10, 2);
+	ft_putstr_fd("%\n", 2);
 }

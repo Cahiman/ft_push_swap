@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:51:00 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/02 15:13:04 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/02 16:00:33 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,6 +50,7 @@ int	main()
 	pa(&data);
 	print_stacks(&data);
 	ft_printf("disorder -> %d\n", (int)(disorder * 10000));
+	write_bench_disorder(disorder);
 	while (i < OP_COUNT)
 	{
 		ft_printf("Operations : %d\n", data.operation[i]);
