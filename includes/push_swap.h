@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/11/27 18:35:26 by basianno         ###   ########.fr       */
+/*   Updated: 2026/12/03 22:24:40 by basianno         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,6 +61,8 @@ typedef struct s_data
 int	check_flag(char *str);
 int	parse_args(int ac, char **av, t_data *data);
 int	is_valid_number(char *str);
+int	args_atoi(char *str, int *result);
+int	check_no_doublons(t_stack *stack, int nbr);
 
 void	swap(t_stack *stack);
 void	rotate(t_stack *stack);
