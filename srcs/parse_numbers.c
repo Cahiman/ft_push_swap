@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 18:23:22 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/03 22:24:01 by basianno         ###   ########.fr       */
+/*   Updated: 2026/12/04 22:54:15 by basianno         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,4 +68,47 @@ int	check_no_doublons(t_stack *stack, int nbr)
 		i++;
 	}
 	return (1);
+}
+
+static void	fill_stack(t_data *data, char **tab)
+{
+	int	j;
+	int	value;
+
+	j = 0;
+	while (tab[j])
+	{
+		if (is_valid_number(tab[j]) == 0)
+			error_exit(data, tab);
+		if (args_atoi(tab[j], &value) == 0)
+			error_exit(data, tab);
+		if (check_no_doublons(&data->a, value) == 0)
+			error_exit(data, tab);
+		data->a.data[data->a.size] = value;
+		data->a.size++;
+		j++;
+	}
+}
+
+void	parse_numbers(int ac, char **av, int start, t_data *data)
+{
+	int	total_nbr;
+	char	**tab;
+	int	i;
+
+	i = start;
+	total_nbr = count_args(ac, av, start, data);
+	data->a.data = malloc(sizeof(int) * total_nbr);
+	data->b.data = malloc(sizeof(int) * total_nbr);
+	if (!data->a.data || !data->b.data)
+		error_exit(data, NULL);
+	while (i < ac)
+	{
+		tab = ft_split(av[i], ' ');
+		if (!tab)
+			error_exit(data, NULL);
+		fill_stack(data, tab);
+		free_split(tab);
+		i++;
+	}
 }
