@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 14:12:08 by basianno          #+#    #+#             */
 /*   Updated: 2026/11/03 17:10:45 by basianno         ###   ########.fr       */

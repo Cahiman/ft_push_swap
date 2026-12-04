@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/16 14:43:49 by basianno          #+#    #+#             */
 /*   Updated: 2026/11/03 16:40:49 by basianno         ###   ########.fr       */

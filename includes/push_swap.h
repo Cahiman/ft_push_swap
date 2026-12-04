@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/04 22:10:30 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/04 22:17:20 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,6 +60,11 @@ typedef struct s_data
 int		check_flag(char *str);
 int		parse_args(int ac, char **av, t_data *data);
 int		is_valid_number(char *str);
+int		args_atoi(char *str, int *result);
+int		check_no_doublons(t_stack *stack, int nbr);
+int		count_args(int ac, char **av, int start, t_data *data);
+
+void	parse_numbers(int ac, char **av, int start, t_data *data);
 
 void	swap(t_stack *stack);
 void	rotate(t_stack *stack);
