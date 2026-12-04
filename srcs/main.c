@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:51:00 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/02 16:00:33 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/04 22:11:12 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,13 +24,14 @@ int	main()
 	data.b.data = malloc(sizeof(int) * 6);
 	if (!data.b.data)
 		return (free(data.a.data), 1);
-	data.a.data[0] = 6;
-	data.a.data[1] = 5;
-	data.a.data[2] = 4;
-	data.a.data[3] = 3;
-	data.a.data[4] = 2;
+	data.a.data[0] = -64324;
+	data.a.data[1] = 543;
+	data.a.data[2] = 5;
+	data.a.data[3] = -34343;
+	data.a.data[4] = 34;
 	data.a.data[5] = 1;
 	data.a.size = 6;
+	rank_input(&data.a);
 	double disorder = disorder_check(&data.a);
 	print_stacks(&data);
 	sa(&data);

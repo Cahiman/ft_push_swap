@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/02 15:59:01 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/04 22:10:30 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,10 +57,9 @@ typedef struct s_data
 	int		strategy;
 }	t_data;
 
-
-int	check_flag(char *str);
-int	parse_args(int ac, char **av, t_data *data);
-int	is_valid_number(char *str);
+int		check_flag(char *str);
+int		parse_args(int ac, char **av, t_data *data);
+int		is_valid_number(char *str);
 
 void	swap(t_stack *stack);
 void	rotate(t_stack *stack);
@@ -90,4 +89,5 @@ void	print_stacks(t_data *data); // A ENLEVER PLUS TARD
 
 double	disorder_check(const t_stack *stack);
 void	write_bench_disorder(double disorder);
+int		rank_input(t_stack *stack);
 #endif
