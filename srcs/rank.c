@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 21:55:00 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/04 22:06:15 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/04 22:19:59 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	rank_input(t_stack *stack)
 
 	ranked_tab = malloc(sizeof(int) * stack->size);
 	if (!ranked_tab)
-		return (0);
+		return (1);
 	i = 0;
 	while (i < stack->size)
 	{
@@ -38,5 +38,5 @@ int	rank_input(t_stack *stack)
 	}
 	free(stack->data);
 	stack->data = ranked_tab;
-	return (1);
+	return (0);
 }
