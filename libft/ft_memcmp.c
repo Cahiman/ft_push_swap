@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/12 08:28:33 by basianno          #+#    #+#             */
 /*   Updated: 2026/09/12 08:41:24 by basianno         ###   ########.fr       */

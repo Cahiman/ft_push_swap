@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/10 10:47:12 by basianno          #+#    #+#             */
 /*   Updated: 2026/09/10 11:00:21 by basianno         ###   ########.fr       */

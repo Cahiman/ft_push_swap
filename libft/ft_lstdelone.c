@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstdelone.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: basianno <basianno@student.42.fr>          +#+  +:+       +#+        */
+/*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 11:37:56 by basianno          #+#    #+#             */
 /*   Updated: 2026/10/28 11:46:23 by basianno         ###   ########.fr       */
