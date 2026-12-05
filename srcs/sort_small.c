@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:22:50 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/05 16:22:40 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/05 16:41:06 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,10 +52,15 @@ void	push_mins(t_data *data)
 	}
 }
 
-void	sort_five(t_data *data)
+void	sort_simple(t_data *data)
 {
+	if (disorder_check(&data->a) == 0)
+		return ;
 	push_mins(data);
-	sort_three(data);
+	if (data->a.size == 3)
+		sort_three(data);
+	else if (data->a.size == 2 && data[0] > data[1]) // second condition not mandtory just to make it clear
+		sa(data);
 	while (data->b.size > 0)
 		pa(data);
 }

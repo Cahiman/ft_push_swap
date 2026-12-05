@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/05 16:23:17 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/05 16:27:44 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -100,5 +100,5 @@ int		find_max(t_stack *stack);
 int		find_min(t_stack *stack);
 void	sort_three(t_data *data);
 void	push_mins(t_data *data);
-void	sort_five(t_data *data);
+void	sort_simple(t_data *data);
 #endif
