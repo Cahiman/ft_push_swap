@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 16:57:49 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/05 22:35:42 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/05 23:22:53 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,19 +22,48 @@ int	ft_sqrt(int n)
 	return (k);
 }
 
+void	bring_closest(t_data *data, int limit)
+{
+	int	top;
+	int	bottom;
+
+	top = 0;
+	while (data->a.data[top] >= limit)
+		top++;
+	bottom = data->a.size - 1;
+	while (data->a.data[bottom] >= limit)
+		bottom--;
+	if (top <= data->a.size - bottom)
+	{
+		while (top > 0)
+		{
+			ra(data);
+			top--;
+		}
+	}
+	else
+	{
+		while (bottom < data->a.size)
+		{
+			rra(data);
+			bottom++;
+		}
+	}
+}
+
 void	push_chunks(t_data *data)
 {
 	int	chunk;
 	int	limit;
 
-	chunk = ft_sqrt(data->a.size);
+	chunk = 2 * ft_sqrt(data->a.size);
 	limit = chunk;
 	while (data->a.size != 0)
 	{
-		if (data->a.data[0] < limit)
-			pb(data);
-		else
-			ra(data);
+		bring_closest(data, limit);
+		pb(data);
+		if (data->b.data[0] < limit - (chunk / 2))
+			rb(data);
 		if (data->b.size == limit)
 			limit += chunk;
 	}
