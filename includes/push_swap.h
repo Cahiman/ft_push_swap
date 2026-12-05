@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/04 22:17:20 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/05 15:32:07 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,4 +95,8 @@ void	print_stacks(t_data *data); // A ENLEVER PLUS TARD
 double	disorder_check(const t_stack *stack);
 void	write_bench_disorder(double disorder);
 int		rank_input(t_stack *stack);
+
+int		find_max(t_stack *stack);
+int		find_min(t_stack *stack);
+void	sort_three(t_data *data);
 #endif
