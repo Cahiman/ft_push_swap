@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   sort_small.c                                       :+:      :+:    :+:   */
+/*   sort_simple.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 14:22:50 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/05 16:41:06 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/05 17:10:26 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -59,7 +59,7 @@ void	sort_simple(t_data *data)
 	push_mins(data);
 	if (data->a.size == 3)
 		sort_three(data);
-	else if (data->a.size == 2 && data[0] > data[1]) // second condition not mandtory just to make it clear
+	else if (data->a.size == 2 && data->a.data[0] > data->a.data[1])
 		sa(data);
 	while (data->b.size > 0)
 		pa(data);
