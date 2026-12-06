@@ -69,8 +69,8 @@ With `--bench`, the program also writes these metrics on **stderr** after sortin
 
 ```
 $> ./push_swap --bench 4 67 3 87 23
-[bench] disorder:  40.00%
-[bench] strategy:  Adaptive / O(n√n)
+[bench] disorder: 40.00%
+[bench] strategy: Adaptive / O(n√n)
 [bench] total_ops: 14
 [bench] sa: 0 sb: 0 ss: 0 pa: 5 pb: 5
 [bench] ra: 0 rb: 3 rr: 0 rra: 0 rrb: 1 rrr: 0
@@ -249,4 +249,4 @@ Big-O ignores constants. Our medium makes about `0.5·n√n` operations, and our
 
 AI was used by yboutakh as a tutor and reviewer: explaining concepts (pointers, Big-O, bitwise operations, the sorting algorithms), reviewing the code written by yboutakh with hints rather than fixes, and drafting this README.
 
-<!-- basianno: add how you used AI for your parts, if you did. -->
+AI was used by basianno as a teacher for his parts (stack operations, parsing, error handling): it explained the concepts he did not know yet, tested his code, and helped him with his bugs.

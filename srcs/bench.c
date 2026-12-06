@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 16:03:02 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/06 16:49:52 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/06 18:52:10 by basianno         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	write_bench_disorder(double disorder)
 	int	decimal;
 	int	int_disorder;
 
-	ft_putstr_fd("[bench] disorder:  ", 2);
+	ft_putstr_fd("[bench] disorder: ", 2);
 	disorder *= 10000;
 	disorder += 0.5;
 	int_disorder = (int)disorder;
@@ -33,7 +33,7 @@ void	write_bench_disorder(double disorder)
 
 void	write_bench_strategy(t_data *data)
 {
-	ft_putstr_fd("[bench] strategy:  ", 2);
+	ft_putstr_fd("[bench] strategy: ", 2);
 	if (data->strategy == SIMPLE)
 		ft_putstr_fd("Simple / ", 2);
 	else if (data->strategy == MEDIUM)

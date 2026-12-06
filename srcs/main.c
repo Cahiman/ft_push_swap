@@ -14,10 +14,9 @@
 
 int	main(int ac, char **av)
 {
-
-	t_data data;
-	int start;
-	int	rank;
+	t_data	data;
+	int		start;
+	int		rank;
 	double	disorder;
 
 	ft_bzero(&data, sizeof(t_data));

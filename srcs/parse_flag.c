@@ -12,7 +12,6 @@
 
 #include "push_swap.h"
 
-
 int	check_flag(char *str)
 {
 	if (ft_strncmp(str, "--adaptive", 11) == 0)

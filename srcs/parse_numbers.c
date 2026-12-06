@@ -58,7 +58,7 @@ int	args_atoi(char *str, int *result)
 
 int	check_no_doublons(t_stack *stack, int nbr)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (i < stack->size)
@@ -92,9 +92,9 @@ static void	fill_stack(t_data *data, char **tab)
 
 void	parse_numbers(int ac, char **av, int start, t_data *data)
 {
-	int	total_nbr;
+	int		total_nbr;
 	char	**tab;
-	int	i;
+	int		i;
 
 	i = start;
 	total_nbr = count_args(ac, av, start, data);

@@ -14,10 +14,10 @@
 
 int	count_args(int ac, char **av, int start, t_data *data)
 {
-	int	total_args;
-	int	i;
-	int	j;
-	char **tab;
+	int		total_args;
+	int		i;
+	int		j;
+	char	**tab;
 
 	i = start;
 	total_args = 0;
