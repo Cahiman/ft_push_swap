@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/05 23:19:52 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/06 14:49:53 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -107,4 +107,8 @@ void	push_chunks(t_data *data);
 void	push_back_max(t_data *data);
 void	sort_medium(t_data *data);
 void	bring_closest(t_data *data, int limit);
+
+int		get_max_bits(t_data *data);
+void	radix_pass(t_data *data, int k, int size);
+void	sort_complex(t_data *data);
 #endif
