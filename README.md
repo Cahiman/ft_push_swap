@@ -68,12 +68,15 @@ The program prints `Error` followed by a newline on **stderr**, and frees all me
 With `--bench`, the program also writes these metrics on **stderr** after sorting:
 
 ```
-[bench] disorder:  49.93%
+$> ./push_swap --bench 4 67 3 87 23
+[bench] disorder:  40.00%
 [bench] strategy:  Adaptive / O(n√n)
-[bench] total_ops: 5895
-[bench] sa:  0 sb: 0 ss: 0 pa: 500 pb: 500
-[bench] ra:  ...  rb:  ...  rr:  0 rra: ... rrb: ... rrr: 0
+[bench] total_ops: 14
+[bench] sa: 0 sb: 0 ss: 0 pa: 5 pb: 5
+[bench] ra: 0 rb: 3 rr: 0 rra: 0 rrb: 1 rrr: 0
 ```
+
+The strategy line shows the requested strategy, then the complexity class of the method that actually ran. With `--adaptive`, the name is `Adaptive` and the class is the one of the method picked for this disorder. With a forced strategy (for example, `--complex`), the line shows that strategy and its own class: `Complex / O(n log n)`.
 
 Because the operations stay on stdout, they can still be piped to the checker:
 
@@ -226,10 +229,10 @@ Big-O ignores constants. Our medium makes about `0.5·n√n` operations, and our
 | Argument parsing: flags, number validation, `int` overflow, duplicates, quoted lists | basianno |
 | Error handling and memory cleanup (`error_exit`, `free_all`) | basianno |
 | `main` and program flow | basianno |
-| Disorder metric and its `--bench` line | yboutakh |
+| Disorder metric | yboutakh |
 | Rank normalisation (`rank_input`) and stack utilities (`find_min`, `find_max`) | yboutakh |
-| Simple, medium, complex and adaptive strategies | yboutakh |
-| Benchmark output | yboutakh / basianno |
+| Simple, medium, complex and adaptive strategies, strategy dispatch (`sort_stack`) | yboutakh |
+| Benchmark output (`--bench`) | yboutakh |
 | README | yboutakh / basianno |
 
 ## Resources
