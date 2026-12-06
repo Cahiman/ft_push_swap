@@ -6,7 +6,7 @@
 /*   By: yboutakh <yboutakh@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 16:57:49 by yboutakh          #+#    #+#             */
-/*   Updated: 2026/12/05 23:22:53 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:20:12 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,6 +98,8 @@ void	push_back_max(t_data *data)
 
 void	sort_medium(t_data *data)
 {
+	if (disorder_check(&data->a) == 0)
+		return ;
 	push_chunks(data);
 	push_back_max(data);
 }

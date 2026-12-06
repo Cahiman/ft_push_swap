@@ -6,7 +6,7 @@
 /*   By: basianno <basianno@learner.42.tech>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 08:50:52 by basianno          #+#    #+#             */
-/*   Updated: 2026/12/06 15:03:36 by yboutakh         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:23:05 by yboutakh         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,6 +55,7 @@ typedef struct s_data
 	int		operation[OP_COUNT];
 	int		bench;
 	int		strategy;
+	int		used;
 }	t_data;
 
 int		check_flag(char *str);
@@ -112,4 +113,6 @@ int		get_max_bits(t_data *data);
 void	radix_pass_a(t_data *data, int k);
 void	radix_pass_b(t_data *data, int k);
 void	sort_complex(t_data *data);
+
+void	sort_adaptive(t_data *data);
 #endif
